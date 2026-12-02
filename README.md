@@ -25,5 +25,3 @@ Nabe reported that some automated market maker deposit and withdrawal inputs pas
 I compared the draft’s validation results against a standalone XRPL server across 304 field combinations and seven flag and fee boundary cases. The outcomes matched the expectations in the test. The `xrpl.js` unit suite also passed all 1,500 tests. The stricter validation changes what the library accepts, so the release decision is still up for maintainer review.
 
 **Status — Open draft.** [Issue #3579](https://github.com/XRPLF/xrpl.js/issues/3579) · [Draft PR #3632 and test results](https://github.com/XRPLF/xrpl.js/pull/3632)
-
-I chose the problems and directed the work, with AI assistance for coding and testing. The linked test results show how to reproduce the checks.
