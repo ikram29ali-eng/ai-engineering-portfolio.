@@ -26,4 +26,4 @@ I compared the draft’s validation results against a standalone XRPL server acr
 
 **Status — Open draft.** [Issue #3579](https://github.com/XRPLF/xrpl.js/issues/3579) · [Draft PR #3632 and test results](https://github.com/XRPLF/xrpl.js/pull/3632)
 
-I used AI assistance to develop the code and run the tests. I’ve linked the test details so others can see what was checked and reproduce the results.
+I chose the problems and directed the work, with AI assistance for coding and testing. The linked test results show how to reproduce the checks.
