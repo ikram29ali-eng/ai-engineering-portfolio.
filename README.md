@@ -1,10 +1,12 @@
 # Ikram Ali — Engineering Portfolio
 
-I work on reliability problems where the details matter. I start with an issue someone has reported, reproduce it, and write tests that show what the change does.
+I work on payment reliability and developer tooling. I start with a reported issue, reproduce it, and share the tests and results so another developer can check the work.
 
-## XRPL payment recovery · Draft PR #4107
+The projects below use JavaScript and TypeScript, Node.js, SQLite, Jest, XRPL Testnet, standalone `rippled`, and GitHub Actions. [Run the payment recovery demo](#run-the-offline-demo).
 
-Yut0Miura asked for a runnable example that shows how to recover payments missed during a WebSocket disconnect. I worked on a JavaScript example that listens for new notifications while it checks validated ledger history. It stores each payment by its transaction hash and saves its progress only after it finishes checking the full range.
+## XRPL payment recovery · PR #4107
+
+The existing XRPL tutorial shows how to listen for incoming payments. Yut0Miura reported that it needed a runnable example for recovering payments missed during a WebSocket disconnect. I worked on a JavaScript example that listens for new notifications while it checks validated ledger history. It stores each payment by its transaction hash and saves its progress only after it finishes checking the full range.
 
 ### Offline demo results
 
@@ -12,7 +14,7 @@ Yut0Miura asked for a runnable example that shows how to recover payments missed
 | --- | --- | --- |
 | Live notifications only | 1 of 3 | 0.5 XRP |
 | Replay without checking for duplicates | 4 records, counting one payment twice | 4.5 XRP |
-| Draft recovery code | All 3, each once | 4 XRP |
+| Recovery example | All 3, each once | 4 XRP |
 
 ### Standalone server tests
 
@@ -38,7 +40,7 @@ node _code-samples/monitor-payments-websocket/js/recovery-demo.cjs
 
 The demo also checks that an interrupted replay leaves the checkpoint at the last completed ledger. Add `--json` to the final command to see the saved transaction hashes and checkpoint. [Demo notes at the tested revision](https://github.com/ikram29ali-eng/xrpl-dev-portal/blob/5800bbdeb3ed52753a3636e1ef05e9e83a93e8bc/_code-samples/monitor-payments-websocket/js/RECOVERY-DRAFT.md#run-the-recovery-demo).
 
-**Status — Open draft.** [Issue #4076](https://github.com/XRPLF/xrpl-dev-portal/issues/4076) · [Draft PR #4107 and test results](https://github.com/XRPLF/xrpl-dev-portal/pull/4107)
+**Status — Open for review, unmerged.** [Issue #4076](https://github.com/XRPLF/xrpl-dev-portal/issues/4076) · [PR #4107 and test results](https://github.com/XRPLF/xrpl-dev-portal/pull/4107)
 
 ## Clio payment investigation · Issue #3292
 
@@ -49,13 +51,13 @@ mvadari reported a difference in the transaction details returned by Clio and `r
 | `transaction_entry` (API v1 and v2) | 159.791508 XRP | Delivered amount absent |
 | `tx` (API v2) | 159.791508 XRP | 159.791508 XRP |
 
-I posted the reproduction and suggested documenting how to use `tx` to confirm the delivered amount. The public result includes the transaction hash, ledger hash, and response fields so another developer can check what I saw. [Testnet reproduction on Clio #3292](https://github.com/XRPLF/clio/issues/3292#issuecomment-7392138212)
+I posted the reproduction and suggested documenting the `tx` lookup so developers reconciling payments can confirm what the recipient received. The public result includes the transaction hash, ledger hash, and response fields so another developer can check what I saw. [Testnet reproduction on Clio #3292](https://github.com/XRPLF/clio/issues/3292#issuecomment-7392138212)
 
 ## XRPL AMM validation · PR #3632
 
 Nabe reported that some automated market maker deposit and withdrawal inputs pass the JavaScript library’s checks and then get rejected by the server. I worked on validation that catches the mode and field combinations earlier, while the developer is still building the transaction.
 
-I compared the proposed validation results against a standalone XRPL server across 304 field combinations and seven flag and fee boundary cases. The outcomes matched the expectations in the test. The `xrpl.js` unit suite also passed all 1,500 tests. The stricter validation changes what the library accepts, so the release decision is still up for maintainer review.
+I compared the proposed validation results against a standalone XRPL server across 304 field combinations and seven flag and fee boundary cases. The outcomes matched the expectations in the test. The `xrpl.js` unit suite also passed all 1,500 tests. On December 3, I reran 67 focused tests on Node.js 22 and they all passed. The full lint run reported two errors in the same unchanged test file on both the PR and its upstream base. The stricter validation changes what the library accepts, so the release decision is still up for maintainer review.
 
 **Status — Open for review, unmerged.** [Issue #3579](https://github.com/XRPLF/xrpl.js/issues/3579) · [PR #3632 and test results](https://github.com/XRPLF/xrpl.js/pull/3632)
 
@@ -63,4 +65,4 @@ I compared the proposed validation results against a standalone XRPL server acro
 
 An unsigned-commit warning could stay on a pull request after its commits had been signed. I added a cleanup step that resolves the warning after the signature check passes and the current commits are verified. Seven local tests with simulated GitHub responses passed, including cases that keep the warning in place when a commit is unsigned or verification is incomplete.
 
-**Status — Open draft.** GitHub-hosted workflow validation is pending. [Issue #210](https://github.com/XRPLF/actions/issues/210) · [Draft PR #216 and test results](https://github.com/XRPLF/actions/pull/216)
+**Status — Open draft.** Three GitHub-hosted workflow runs are awaiting maintainer approval. [Issue #210](https://github.com/XRPLF/actions/issues/210) · [Draft PR #216 and test results](https://github.com/XRPLF/actions/pull/216)
