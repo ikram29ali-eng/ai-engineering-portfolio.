@@ -29,7 +29,7 @@ The result demonstrates that this application policy works through Relay's exist
 
 **Limits:** Evidence flags and parent-supplied state are synthetic and trusted. This does not establish production persistence, concurrency safety, real evidence quality, or measured model-cost or latency savings. The response-cache plugin and full Relay regression suite were not run. The reproduction script was syntax checked; the recorded build used equivalent commands.
 
-**AI assistance:** I set the scope and verification requirements; Codex assisted with research, implementation, the source build, and verification. This is personal research, with no NVIDIA endorsement or upstream submission.
+**AI assistance:** With assistance from AI. This is personal research, with no NVIDIA endorsement or upstream submission.
 
 [Experiment, results, provenance, and reproduction instructions](experiments/relay-objective-continuity/README.md)
 
