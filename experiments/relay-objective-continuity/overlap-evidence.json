@@ -1,0 +1,476 @@
+{
+  "checked_on": "2026-12-05",
+  "scope": "Targeted overlap search; not exhaustive proof of absence; prior cache/guard/replay findings supplied by user retained.",
+  "searches": [
+    {
+      "repo": "NVIDIA/NeMo-Relay",
+      "query": "\"objective\"",
+      "kind": "issue search",
+      "matches": [],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay",
+      "query": "\"dependency fingerprint\"",
+      "kind": "issue search",
+      "matches": [],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay",
+      "query": "\"acceptance criteria\"",
+      "kind": "issue search",
+      "matches": [
+        {
+          "number": 1980,
+          "title": "[Enhancement]: Register in-process PII detectors from Python and Node.js",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1980"
+        },
+        {
+          "number": 1716,
+          "title": "[Enhancement]: Add a DeepSeek Harness integration",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1716"
+        },
+        {
+          "number": 1674,
+          "title": "[Enhancement]: Support nemo-relay-runtime and nemo-relay-types as a network-free dependency",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1674"
+        },
+        {
+          "number": 1698,
+          "title": "[Enhancement]: Start Claude Code with no dummy key when Relay supplies the credential",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1698"
+        },
+        {
+          "number": 1670,
+          "title": "[Enhancement]: Validate packaged Python consumers on Python 3.12 and 3.13",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1670"
+        },
+        {
+          "number": 1618,
+          "title": "[Bug]: Python log configuration silently drops completed-span context retention",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1618"
+        },
+        {
+          "number": 1555,
+          "title": "[Enhancement]: ATOF stream sinks expose runtime diagnostics",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1555"
+        },
+        {
+          "number": 1659,
+          "title": "[Documentation]: Rust quick start and cargo install need protoc and Buf, but only the worker pages say so",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1659"
+        },
+        {
+          "number": 1621,
+          "title": "[Bug]: Python observability constructor declarations disagree with runtime",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1621"
+        },
+        {
+          "number": 1612,
+          "title": "[Enhancement]: Enable selected sanitized field mappings for GenAI traces",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1612"
+        },
+        {
+          "number": 1697,
+          "title": "[Enhancement]: Browser sign-in with PKCE for OIDC upstreams",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1697"
+        },
+        {
+          "number": 1606,
+          "title": "[Bug]: Typed LLM stream closure does not await source iterator cleanup",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1606"
+        },
+        {
+          "number": 1725,
+          "title": "[Enhancement]: Claude Code lists the deployment's models when Relay supplies the credential",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1725"
+        },
+        {
+          "number": 1707,
+          "title": "[Enhancement]: Revoke the OIDC tokens at the issuer on auth logout",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1707"
+        },
+        {
+          "number": 1663,
+          "title": "[Enhancement]: Fern endpoint snippets for daemon routes, with an OpenAPI spec tested against the router",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1663"
+        },
+        {
+          "number": 1409,
+          "title": "[Enhancement]: Mark failed LangChain tool calls in ATIF observations",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1409"
+        },
+        {
+          "number": 1624,
+          "title": "[Bug]: Python type declarations reject supported APIs and allow unsupported stream awaits",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1624"
+        },
+        {
+          "number": 1702,
+          "title": "[Enhancement]: Relaunch a daemon worker at once when its process has exited",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1702"
+        },
+        {
+          "number": 1616,
+          "title": "[Bug]: Python streaming finalizer failures are reported as successful completion",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1616"
+        },
+        {
+          "number": 1410,
+          "title": "[Enhancement]: Name the trajectory in ATIF HTTP delivery-failure logs and guide `timeout_millis`",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1410"
+        },
+        {
+          "number": 1710,
+          "title": "[Enhancement]: Install Codex's SessionEnd and Interrupt hooks",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1710"
+        },
+        {
+          "number": 1415,
+          "title": "[Enhancement]: Let ATIF HTTP uploads carry top-level fields such as NeMo Helix Intake `evaluation_context`",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1415"
+        },
+        {
+          "number": 1604,
+          "title": "[Bug]: DataclassCodec treats explicitly supplied None as an omitted tool argument",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1604"
+        },
+        {
+          "number": 1597,
+          "title": "[Enhancement]: Report OTLP partial success as a runtime diagnostic",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1597"
+        },
+        {
+          "number": 1414,
+          "title": "[Enhancement]: ATIF trajectories grow quadratically with the number of model calls",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1414"
+        },
+        {
+          "number": 1562,
+          "title": "[Enhancement]: Handle Claude Code's StopFailure hook so failed turns are recorded as failed",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1562"
+        },
+        {
+          "number": 1615,
+          "title": "[Enhancement]: Generalize cache_write_tokens to per-duration counts",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1615"
+        },
+        {
+          "number": 1395,
+          "title": "[Documentation]: Python examples in the LLM and tool instrumentation guides call subscribers.flush() inside a running event loop",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1395"
+        },
+        {
+          "number": 1501,
+          "title": "[Enhancement]: Evaluate attribution sufficiency across nested agent scopes",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1501"
+        },
+        {
+          "number": 1197,
+          "title": "Preserve Relay scope hierarchy for platform-served LangGraph agents",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1197"
+        },
+        {
+          "number": 1318,
+          "title": "[Enhancement]: make the Codex ChatGPT upstream configurable",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1318"
+        },
+        {
+          "number": 1679,
+          "title": "[Enhancement]: Add a Python example plugin that builds unsigned batch payment transactions through an external gateway",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1679"
+        },
+        {
+          "number": 1297,
+          "title": "[Enhancement]: Support optional operational file log sinks without blocking daemon startup",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1297"
+        },
+        {
+          "number": 1590,
+          "title": "[Enhancement]: Route Codex through OpenRouter without replacing the selected provider",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1590"
+        },
+        {
+          "number": 548,
+          "title": "[Enhancement]: Support Oracle Cloud Infrastructure (OCI) Generative AI as a provider",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/548"
+        },
+        {
+          "number": 1108,
+          "title": "[Enhancement]: support private caller-credential use by native execution plugins",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1108"
+        },
+        {
+          "number": 958,
+          "title": "feat: make context propagation opt-out across observability",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/958"
+        },
+        {
+          "number": 799,
+          "title": "[Enhancement]: Provide consistent environment-backed exporter headers across bindings",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/799"
+        },
+        {
+          "number": 445,
+          "title": "[Enhancement]: Standardize tool execution results across Relay",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/445"
+        },
+        {
+          "number": 1006,
+          "title": "[Bug]: Tool execution intercepts cannot access the managed tool_call_id",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1006"
+        },
+        {
+          "number": 637,
+          "title": "Support Android/Bionic Python packaging and document Termux compatibility",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/637"
+        },
+        {
+          "number": 567,
+          "title": "[Documentation]: Migrate the ATOF Core specification to NeMo Relay",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/567"
+        },
+        {
+          "number": 805,
+          "title": "[Enhancement]: Model DeepAgents orchestrator and local subagents as nested Relay Agent scopes",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/805"
+        },
+        {
+          "number": 639,
+          "title": "[Enhancement]: Evaluate NeMo Relay support for Termux/Bionic Python",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/639"
+        },
+        {
+          "number": 716,
+          "title": "[Enhancement]: Expose safe typed asynchronous callbacks in the Rust native-plugin SDK",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/716"
+        },
+        {
+          "number": 152,
+          "title": "[Enhancement]: \ud83c\udf1f NeMo Relay x WisePick - Runtime Contracts & Replayable Routing Semantics",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/152"
+        },
+        {
+          "number": 550,
+          "title": "[Enhancement]: Add worker-backed local-model providers for PII redaction",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/550"
+        },
+        {
+          "number": 1089,
+          "title": "[Enhancement]: Export OTLP traces to a local file",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/1089"
+        },
+        {
+          "number": 323,
+          "title": "[Enhancement]: Track topology-aware ACG cache/token benefit",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/323"
+        },
+        {
+          "number": 742,
+          "title": "[Enhancement]: Add cross-binding MCP client mapping for managed tool execution",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/742"
+        }
+      ],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay",
+      "query": "\"blocker\"",
+      "kind": "issue search",
+      "matches": [
+        {
+          "number": 673,
+          "title": "[Enhancement]: Initialize discovered [[plugins.dynamic]] without caller-built specs in Python",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/issues/673"
+        }
+      ],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay",
+      "kind": "exact-prs",
+      "total_count": 1,
+      "items": [
+        {
+          "title": "feat(plugin): prototype Rampart PII worker",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/551"
+        }
+      ]
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay",
+      "kind": "extra-prs",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay",
+      "kind": "fingerprint-prs",
+      "total_count": 21,
+      "items": [
+        {
+          "title": "feat(codecs)!: add borrowed normalized codec content views across Rust and language bindings APIs",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1800"
+        },
+        {
+          "title": "feat!: add borrowed normalized codec content views across Rust and language bindings APIs",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1730"
+        },
+        {
+          "title": "fix(cli): reuse MCP gateways across configuration changes",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/981"
+        },
+        {
+          "title": "docs: clarify shared MCP gateway authentication",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1081"
+        },
+        {
+          "title": "feat: make the Codex ChatGPT upstream configurable",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1319"
+        },
+        {
+          "title": "docs: update 0.10 release notes for latest fixes",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1269"
+        },
+        {
+          "title": "fix: prevent compaction deadlocks and allow long execution",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1182"
+        },
+        {
+          "title": "feat: integrate bounded CLI diagnostics",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1449"
+        },
+        {
+          "title": "fix(daemon): let one identity hold several route tokens",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1190"
+        },
+        {
+          "title": "fix(adaptive): reuse stable ACG scaffolds",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/481"
+        },
+        {
+          "title": "fix: let hooks verify a daemon that runs under another account",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1407"
+        },
+        {
+          "title": "feat(gateway): make the provider passthrough HTTP timeout configurable",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1051"
+        },
+        {
+          "title": "feat: add private provider dispatch for native execution plugins",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1111"
+        },
+        {
+          "title": "feat: add opt-in exact-match caching for LLM responses",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/404"
+        },
+        {
+          "title": "feat: add provider-specific gateway authentication",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/440"
+        },
+        {
+          "title": "enhancement: expose daemon health and worker status routes",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/1142"
+        },
+        {
+          "title": "fix(cli): serialize bootstrap key initialization",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/788"
+        },
+        {
+          "title": "refactor(cli): share file-backed plugin activation",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/685"
+        },
+        {
+          "title": "feat: reuse topology-aware ACG cache prefixes",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/322"
+        },
+        {
+          "title": "test: improve Rust runtime coverage",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/367"
+        },
+        {
+          "title": "fix: make native dynamic plugin example satisfy trust policy",
+          "url": "https://github.com/NVIDIA/NeMo-Relay/pull/326"
+        }
+      ]
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay-Plugins",
+      "query": "\"objective\"",
+      "kind": "issue search",
+      "matches": [],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay-Plugins",
+      "query": "\"dependency fingerprint\"",
+      "kind": "issue search",
+      "matches": [],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay-Plugins",
+      "query": "\"acceptance criteria\"",
+      "kind": "issue search",
+      "matches": [],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay-Plugins",
+      "query": "\"blocker\"",
+      "kind": "issue search",
+      "matches": [],
+      "limit": 50
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay-Plugins",
+      "kind": "exact-prs",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay-Plugins",
+      "kind": "extra-prs",
+      "total_count": 0,
+      "items": []
+    },
+    {
+      "repo": "NVIDIA/NeMo-Relay-Plugins",
+      "kind": "fingerprint-prs",
+      "total_count": 0,
+      "items": []
+    }
+  ],
+  "portfolio": {
+    "owner": "ikram29ali-eng",
+    "preferred_repo": "ai-agent-reliability-evals",
+    "preferred_repo_lookup": "404; not found among connected account repositories",
+    "reviewed": [
+      "ai-engineering-portfolio./README.md",
+      "noc-alert-triage-assistant/triage_assistant.py",
+      "incident-note-quality-checker/quality_checker.py"
+    ],
+    "finding": "Inspected primary portfolio index and executable NOC projects; no matching cross-cycle objective registry policy found. Unrelated XRPL forks not re-reviewed."
+  },
+  "tools_unavailable": [
+    "read_thread",
+    "mcp__codex_app__update_running_summary"
+  ],
+  "previous_runtime_attempts": {
+    "source": "39765d2ec5ffb83575cd6519df1be8c0d449a25e",
+    "native_run": false,
+    "reason": "No Rust toolchain or installed Relay. Exact alpha wheel version unavailable. Published rc5 wheels have macOS arm64 only; current host x86_64; arch -arm64 failed. No substitute runtime claimed."
+  },
+  "runtime": {
+    "source": "39765d2ec5ffb83575cd6519df1be8c0d449a25e",
+    "native_run": true,
+    "source_built": true,
+    "runs_passed": 2,
+    "evidence_files": [
+      "native-provenance.json",
+      "native-build.json",
+      "native-results.json"
+    ]
+  }
+}
