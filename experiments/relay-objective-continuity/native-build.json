@@ -1,0 +1,48 @@
+{
+  "baseline_commit": "39765d2ec5ffb83575cd6519df1be8c0d449a25e",
+  "buf_version": "1.75.0",
+  "build_command": "python -m maturin build --manifest-path SOURCE/crates/python/Cargo.toml --locked --profile dev --out WHEELS",
+  "build_profile": "dev (unoptimized + debuginfo)",
+  "cargo_features": [
+    "pyo3/extension-module (baseline pyproject default)"
+  ],
+  "cargo_locked": true,
+  "checks": "passed",
+  "execution_processes_per_run": 16,
+  "extra_test_features": [],
+  "first_build_failure": "Missing protoc; resumed after installing baseline-pinned protoc and Buf in the isolated work directory. No source patch.",
+  "maturin_version": "1.16.0",
+  "native_matches_offline_control": true,
+  "native_repeat_byte_identical": true,
+  "native_runs_passed": 2,
+  "network_denial_probe_errno": 1,
+  "network_during_runtime": "Denied by macOS sandbox-exec for verification, parent, and child cycles.",
+  "normal_downstream_calls": 8,
+  "normal_intercept_calls": 0,
+  "not_verified": [
+    "Full Relay regression suite",
+    "Response-cache plugin execution",
+    "Production persistence/concurrency",
+    "Second clean build via standalone reproduction script"
+  ],
+  "platform": "macOS x86_64",
+  "policy_downstream_calls": 5,
+  "policy_intercept_calls": 8,
+  "protoc_version": "31.1",
+  "python_version": "3.13.3",
+  "rust_version": "1.96.1 (31fca3adb 2026-06-26)",
+  "source_unchanged": true,
+  "source_verification": {
+    "archive_line_ending_note": "git archive applied eol=crlf to scripts/latency_benchmark/data/mock-codex.cmd; restored its exact pinned blob before final verification.",
+    "baseline_commit": "39765d2ec5ffb83575cd6519df1be8c0d449a25e",
+    "comparison": "Every extracted tracked blob now matches pinned Git tree byte-for-byte.",
+    "mismatches": [],
+    "tracked_files_checked": 2231
+  },
+  "tool_download_hashes": {
+    "buf": "ff6d0979143c661d59178a032c57be883b2ac03dc9bf7d00ffca222b0354bd46",
+    "protoc_archive": "485e87088b18614c25a99b1c0627918b3ff5b9fde54922fb1c920159fab7ba29",
+    "rustup_init": "bc107f1fb0228de7fa32413c89c1b305cea9cd256e94b01150cd054128145429"
+  },
+  "tool_lifecycles_checked_per_run": 16
+}

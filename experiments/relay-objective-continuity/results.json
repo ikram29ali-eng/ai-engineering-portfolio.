@@ -1,0 +1,270 @@
+{
+  "checks": "passed",
+  "execution": "offline application-policy simulation; Relay NOT executed",
+  "explicit_identity_cache_model_calls": 5,
+  "normal_calls": 8,
+  "policy_calls": 5,
+  "relay_source_baseline": "39765d2ec5ffb83575cd6519df1be8c0d449a25e",
+  "runs": {
+    "normal": [
+      {
+        "cycle": 1,
+        "decision": "execute",
+        "dependency_fingerprint": "dc8e623b90525355809a64464754fbcc3e826e82b0b2df67a4eb0f56ef507c8a",
+        "downstream_calls": 1,
+        "label": "initial blocker",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "source"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 2,
+        "decision": "execute",
+        "dependency_fingerprint": "dc8e623b90525355809a64464754fbcc3e826e82b0b2df67a4eb0f56ef507c8a",
+        "downstream_calls": 1,
+        "label": "same evidence, new wording",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "source"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 3,
+        "decision": "execute",
+        "dependency_fingerprint": "dc8e623b90525355809a64464754fbcc3e826e82b0b2df67a4eb0f56ef507c8a",
+        "downstream_calls": 1,
+        "label": "unrelated dependency changes",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "source"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 4,
+        "decision": "execute",
+        "dependency_fingerprint": "11fc7383b024a84b80411b72e4f076b0fb84b3ac3103e07653f7d2f538249195",
+        "downstream_calls": 1,
+        "label": "relevant evidence changes",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 5,
+        "decision": "execute",
+        "dependency_fingerprint": "11fc7383b024a84b80411b72e4f076b0fb84b3ac3103e07653f7d2f538249195",
+        "downstream_calls": 1,
+        "label": "unchanged accepted objective",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 6,
+        "decision": "execute",
+        "dependency_fingerprint": "ed663a4c82a52c7f1253fff205d45c3811768e25344cdc6f0402202bca12f34f",
+        "downstream_calls": 1,
+        "label": "new acceptance contract",
+        "native_runtime": null,
+        "objective_id": "report-A-v2",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "review"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 7,
+        "decision": "execute",
+        "dependency_fingerprint": "2bcc10c39b94627a9cfbece46ff9120c9959509ddf0a83a34d8a0277da39a021",
+        "downstream_calls": 1,
+        "label": "review evidence changes",
+        "native_runtime": null,
+        "objective_id": "report-A-v2",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 8,
+        "decision": "execute",
+        "dependency_fingerprint": "f328bdf1527cf20fe5b3207bb200a61518094b78a53927a405e330ddd24bf69a",
+        "downstream_calls": 1,
+        "label": "separate objective",
+        "native_runtime": null,
+        "objective_id": "report-B-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      }
+    ],
+    "policy": [
+      {
+        "cycle": 1,
+        "decision": "execute",
+        "dependency_fingerprint": "dc8e623b90525355809a64464754fbcc3e826e82b0b2df67a4eb0f56ef507c8a",
+        "downstream_calls": 1,
+        "label": "initial blocker",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "source"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 2,
+        "decision": "preserve_blocked",
+        "dependency_fingerprint": "dc8e623b90525355809a64464754fbcc3e826e82b0b2df67a4eb0f56ef507c8a",
+        "downstream_calls": 0,
+        "label": "same evidence, new wording",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "source"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 3,
+        "decision": "preserve_blocked",
+        "dependency_fingerprint": "dc8e623b90525355809a64464754fbcc3e826e82b0b2df67a4eb0f56ef507c8a",
+        "downstream_calls": 0,
+        "label": "unrelated dependency changes",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "source"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 4,
+        "decision": "execute",
+        "dependency_fingerprint": "11fc7383b024a84b80411b72e4f076b0fb84b3ac3103e07653f7d2f538249195",
+        "downstream_calls": 1,
+        "label": "relevant evidence changes",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 5,
+        "decision": "preserve_accepted",
+        "dependency_fingerprint": "11fc7383b024a84b80411b72e4f076b0fb84b3ac3103e07653f7d2f538249195",
+        "downstream_calls": 0,
+        "label": "unchanged accepted objective",
+        "native_runtime": null,
+        "objective_id": "report-A-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 6,
+        "decision": "execute",
+        "dependency_fingerprint": "ed663a4c82a52c7f1253fff205d45c3811768e25344cdc6f0402202bca12f34f",
+        "downstream_calls": 1,
+        "label": "new acceptance contract",
+        "native_runtime": null,
+        "objective_id": "report-A-v2",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [
+            "review"
+          ],
+          "status": "blocked"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 7,
+        "decision": "execute",
+        "dependency_fingerprint": "2bcc10c39b94627a9cfbece46ff9120c9959509ddf0a83a34d8a0277da39a021",
+        "downstream_calls": 1,
+        "label": "review evidence changes",
+        "native_runtime": null,
+        "objective_id": "report-A-v2",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      },
+      {
+        "cycle": 8,
+        "decision": "execute",
+        "dependency_fingerprint": "f328bdf1527cf20fe5b3207bb200a61518094b78a53927a405e330ddd24bf69a",
+        "downstream_calls": 1,
+        "label": "separate objective",
+        "native_runtime": null,
+        "objective_id": "report-B-v1",
+        "relay_tool_lifecycle": [],
+        "result": {
+          "blockers": [],
+          "status": "accepted"
+        },
+        "wrapper_calls": 0
+      }
+    ]
+  }
+}
