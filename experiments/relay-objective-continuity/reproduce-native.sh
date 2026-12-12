@@ -22,8 +22,11 @@ test "$(git -C "$build_dir/source" rev-parse HEAD)" = "$baseline"
 test -z "$(git -C "$build_dir/source" status --porcelain)"
 if [ ! -x "$CARGO_HOME/bin/rustc" ]; then
     rust_host=x86_64-apple-darwin
+    rustup_version=1.28.2
+    rustup_init_digest=20a2c6f4f17bbee73cbf8f6386a0ad13c7f7e447762f85be02f2722158f1b3f0
     curl --fail --location --silent --show-error \
-        "https://static.rust-lang.org/rustup/dist/$rust_host/rustup-init" -o "$build_dir/rustup-init"
+        "https://static.rust-lang.org/rustup/archive/$rustup_version/$rust_host/rustup-init" -o "$build_dir/rustup-init"
+    python3 -c 'import hashlib,sys; from pathlib import Path; assert hashlib.sha256(Path(sys.argv[1]).read_bytes()).hexdigest()==sys.argv[2]' "$build_dir/rustup-init" "$rustup_init_digest"
     chmod u+x "$build_dir/rustup-init"
     "$build_dir/rustup-init" -y --no-modify-path --profile minimal --default-toolchain 1.96.1
 fi
