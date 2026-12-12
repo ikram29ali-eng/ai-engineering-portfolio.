@@ -90,6 +90,6 @@ No complete Relay regression suite was run because Relay source was not modified
 
 ## Scope and publication
 
-The owner authorized native verification before GitHub publication. The preferred `ikram29ali-eng/ai-agent-reliability-evals` repository was not found through the connected account or direct lookup (404). The intended destination is the separate `research/relay-objective-policy` branch of the existing `ikram29ali-eng/ai-engineering-portfolio.` repository, under `experiments/relay-objective-continuity/`. The portfolio's main branch and existing introduction remain unchanged.
+The owner authorized native verification before GitHub publication and then inclusion in the main portfolio. The verified experiment is included on the `main` branch of `ikram29ali-eng/ai-engineering-portfolio.`, under `experiments/relay-objective-continuity/`, with an entry in the portfolio README. The original verified research snapshot remains at commit `d7fdeb30124fc94483e46310ffc52a4bffeaeb40` on `research/relay-objective-policy`. The executable experiment and verification evidence are unchanged from that snapshot.
 
 No NVIDIA issue, PR, upstream push, or external message was made. No paid model call, global installation, credential change, or change to Ali’A, live agents, Docker services, or production occurred. The compiled wheel and dependency caches remain local and are not included in the GitHub deliverable.

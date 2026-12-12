@@ -2,7 +2,36 @@
 
 I work on payment reliability and developer tooling. I start with a reported issue, reproduce it, and share the tests and results so another developer can check the work.
 
-The projects below use JavaScript and TypeScript, Node.js, SQLite, Jest, XRPL Testnet, standalone `rippled`, and GitHub Actions. [Run the payment recovery demo](#run-the-offline-demo).
+The projects below use Python, Rust source builds, JavaScript and TypeScript, Node.js, SQLite, Jest, XRPL Testnet, standalone `rippled`, and GitHub Actions. [Run the payment recovery demo](#run-the-offline-demo).
+
+## NeMo Relay objective continuity · Reliability evaluation
+
+**Engineering focus:** agent reliability, reproducible experiments, source verification, and AI-assisted development.
+
+I directed an evaluation of a specific reliability question: can an application preserve an objective's blocker across repeated execution cycles and reopen evaluation when relevant evidence changes? I set the scope, required checks for overlapping work, specified the exact Relay baseline, and required native verification before publishing the result.
+
+The resulting experiment uses a trusted objective ID, acceptance contract, and dependency fingerprint. Relay's existing execution intercepts preserve the prior result while that identity stays unchanged and evaluate again when relevant evidence or an explicit objective revision changes.
+
+### Verified native results
+
+The experiment ran against Relay source commit `39765d2ec5ffb83575cd6519df1be8c0d449a25e`, built in an isolated local environment. Each comparison used eight fresh execution processes, with explicit JSON state passed between cycles and network access disabled.
+
+| Approach | Evaluator calls | Returned results |
+| --- | ---: | --- |
+| Normal Relay execution | 8 | Matched the policy path in every cycle |
+| Objective continuity policy | 5 | Preserved unchanged blockers/results and reevaluated changed identities |
+
+Two native runs passed with identical results. Relay emitted tool start/end events for every call. Verification checked 2,231 source files, all 60 installed Python wrappers, and the loaded native extension's match to the built wheel.
+
+### What the evidence supports
+
+The result demonstrates that this application policy works through Relay's existing APIs across separate processes, without a runtime patch. The overlap review also matters: existing caching supplied with the same trusted identity could achieve equivalent suppression. I present this as a reproducible reliability evaluation, with no novelty claim.
+
+**Limits:** Evidence flags and parent-supplied state are synthetic and trusted. This does not establish production persistence, concurrency safety, real evidence quality, or measured model-cost or latency savings. The response-cache plugin and full Relay regression suite were not run. The reproduction script was syntax checked; the recorded build used equivalent commands.
+
+**AI assistance:** I set the scope and verification requirements; Codex assisted with research, implementation, the source build, and verification. This is personal research, with no NVIDIA endorsement or upstream submission.
+
+[Experiment, results, provenance, and reproduction instructions](experiments/relay-objective-continuity/README.md)
 
 ## XRPL payment recovery · PR #4107
 
