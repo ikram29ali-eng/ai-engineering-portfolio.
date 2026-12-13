@@ -1,0 +1,78 @@
+# Security Policy
+
+## Supported Versions
+
+Security updates are currently provided for the latest
+maintained version of this project.
+
+| Version | Supported |
+| ------- | --------- |
+| Latest maintained version | ✅ |
+| Previous versions | ❌ |
+| Experimental versions | ❌ |
+
+## Reporting a Vulnerability
+
+We encourage responsible disclosure of security vulnerabilities.
+
+Please do not disclose vulnerabilities through public GitHub
+issues, discussions, or pull requests.
+
+Use GitHub's private vulnerability reporting feature under
+the repository's Security tab, when available.
+
+Please include:
+
+- A description of the vulnerability
+- Affected components or versions
+- Steps to reproduce the issue safely
+- Potential security impact
+- Suggested remediation, if applicable
+
+Never include real credentials, API keys, private keys,
+financial information, or sensitive personal information.
+
+## Response Timeline
+
+We aim to:
+
+- Acknowledge reports within 72 hours.
+- Provide an initial assessment within 7 business days.
+- Provide updates as remediation progresses.
+
+Resolution timelines depend on severity and complexity.
+
+## Security Scope
+
+We welcome reports involving:
+
+- Authentication and authorization
+- Sensitive information exposure
+- API and endpoint security
+- AI agent permission boundaries
+- Prompt injection and unauthorized actions
+- Financial transaction safeguards
+- Human approval bypasses
+- Dependency vulnerabilities
+- Data integrity and audit logging
+
+## Responsible Disclosure
+
+Please avoid activities that could disrupt services,
+access unauthorized information, or affect production
+systems.
+
+Allow reasonable time for investigation and remediation
+before public disclosure.
+
+## Security Principles
+
+This project prioritizes:
+
+- Least-privilege access
+- Human oversight
+- Secure credential management
+- Explicit authorization
+- Financial asset protection
+- Auditability and accountability
+- Fail-safe behavior
